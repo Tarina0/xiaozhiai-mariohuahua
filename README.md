@@ -31,7 +31,7 @@
 ├── firmware/
 │   └── merged-binary.bin                    # 已编译好的整合固件（ESP32-S3，可直接烧录）
 ├── server/
-│   └── config.yaml                          # 配套服务端配置文件（含“闲聊花花”人设提示词，已脱敏 API Key）
+│   └── config.yaml                          # 配套服务端配置文件
 ├── main/
 │   ├── application.cc                       # 对话开始/结束按键提示音支持
 │   ├── assets.cc                            # 修复无屏幕设备初始化崩溃
